@@ -124,4 +124,4 @@ fake-news-detection-glove-lstm/
 ## 🙏 Acknowledgments
 
 - GloVe embeddings by Stanford NLP
-- Dataset source: [https://drive.google.com/file/d/11bpsoi7Hf8iy0RK2YrxDqcZH4VtOSl5Q/view?usp=sharing]
+- Dataset source: [https://drive.google.com/drive/folders/1izYmkSa8Tam9kfHLo3qdLIZZVCCQqVU_?usp=drive_link]
